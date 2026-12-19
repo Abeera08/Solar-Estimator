@@ -175,7 +175,7 @@ def main() -> None:
                     "export_rate": export_rate,
                 }
                 resp = client.chat.completions.create(
-                    model="llama-3.3-70b-versatile",
+                    model="openai/gpt-oss-120b",
                     temperature=0.2,
                     max_tokens=1200,
                     response_format={"type": "json_object"},
